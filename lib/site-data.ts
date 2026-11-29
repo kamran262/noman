@@ -1,0 +1,175 @@
+export const contact = {
+  phoneDisplay: '+92 340 0513529',
+  phoneLocal: '0340 0513529',
+  whatsappUrl: 'https://wa.me/923400513529',
+  address: 'Road 4B, Rawalpindi, Pakistan',
+  hours: 'Monday – Saturday (09:00 – 17:00 PKT)',
+}
+
+export const navLinks = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About Us' },
+  { href: '/service', label: 'Services' },
+  { href: '/project', label: 'Portfolio & Proof' },
+  { href: '/contact', label: 'Contact Us' },
+]
+
+export const heroMetrics = [
+  { value: '8+', label: 'Years Experience' },
+  { value: '1,000+', label: 'Academies Worked With' },
+  { value: '15 Crore+', label: 'PKR Ad Spend Managed' },
+]
+
+export type Region = 'UK' | 'US' | 'USCA' | 'AUSNZ' | 'EU'
+export type Objective = 'Leads' | 'Messages'
+
+export const regionLabels: Record<Region, string> = {
+  UK: 'United Kingdom',
+  US: 'United States',
+  USCA: 'US & Canada',
+  AUSNZ: 'Australia / NZ',
+  EU: 'UK & Germany',
+}
+
+export type Campaign = {
+  name: string
+  region: Region
+  status: 'Active' | 'Off'
+  objective: Objective
+  results: number
+  costPerResult: number
+  spent: number
+}
+
+const c = (
+  name: string,
+  region: Region,
+  objective: Objective,
+  results: number,
+  costPerResult: number,
+  spent: number,
+  status: Campaign['status'] = 'Off',
+): Campaign => ({ name, region, objective, results, costPerResult, spent, status })
+
+export const campaigns: Campaign[] = [
+  c('Al Mustafa', 'UK', 'Leads', 787, 932.14, 733597.16, 'Active'),
+  c('TIAOB', 'UK', 'Leads', 559, 957.95, 535494.03),
+  c('Al Burhan', 'USCA', 'Messages', 546, 1162.77, 634871.27, 'Active'),
+  c('Online Quran', 'AUSNZ', 'Messages', 493, 1550.17, 764231.85, 'Active'),
+  c('Online Quran', 'UK', 'Leads', 460, 2120.88, 975602.83),
+  c('Online Quran', 'AUSNZ', 'Messages', 396, 1473.64, 583559.5, 'Active'),
+  c('Online Quran', 'US', 'Messages', 393, 2799.32, 1100131.13),
+  c('Quran For Kids', 'US', 'Messages', 358, 1977.84, 708066.93),
+  c('Al Burhan', 'UK', 'Leads', 335, 2462.85, 825055.56, 'Active'),
+  c('UK + Germany Leads', 'EU', 'Leads', 311, 2124.73, 660792.31),
+  c('TIAOB', 'US', 'Messages', 280, 2127.09, 595584.07),
+  c('EQuran School', 'UK', 'Leads', 257, 1575.4, 404877.58),
+  c('Online Quran', 'AUSNZ', 'Messages', 248, 1561.9, 387352.04, 'Active'),
+  c('Quran For Kids', 'UK', 'Leads', 219, 2471.05, 541160.12),
+  c('Iqra Noor ul Quran', 'USCA', 'Messages', 199, 1285.0, 255715.21),
+  c('Quran For Kids', 'UK', 'Leads', 198, 2312.74, 457922.99, 'Active'),
+  c('Online Quran', 'AUSNZ', 'Messages', 194, 1378.49, 267427.9, 'Active'),
+  c('Your Quran Tutor', 'US', 'Messages', 186, 1323.6, 246189.09),
+  c('Tajweed ul Quran', 'UK', 'Leads', 181, 1599.74, 289552.31),
+  c('Al Quran Academy', 'USCA', 'Messages', 180, 1406.89, 253240.84),
+  c('Tajweed ul Quran', 'USCA', 'Messages', 175, 1890.0, 330640.0),
+  c('Online Quran', 'UK', 'Leads', 136, 2195.37, 298570.07, 'Active'),
+  c('TIAOB', 'USCA', 'Messages', 127, 945.37, 120061.95),
+  c('Al Burhan', 'US', 'Messages', 120, 1437.56, 172507.01),
+  c('eQuran School', 'UK', 'Leads', 117, 1554.08, 181827.27),
+  c('Quranio', 'UK', 'Leads', 92, 911.31, 83840.52, 'Active'),
+  c('Faiz-Al-Quran', 'UK', 'Leads', 84, 1938.18, 162807.33),
+  c('Hidaya Online Quran', 'UK', 'Leads', 82, 2489.86, 204168.2),
+  c('TIAOB', 'US', 'Messages', 80, 2580.24, 206419.1),
+  c('eQuran', 'UK', 'Leads', 79, 1855.3, 146568.32),
+  c('Al Huda International', 'USCA', 'Messages', 75, 1573.04, 117977.97, 'Active'),
+  c('Quran For Kids', 'UK', 'Leads', 75, 1958.28, 146870.92),
+  c('EQuran School', 'US', 'Messages', 72, 2178.75, 156869.75),
+  c('Hidaya Online Quran', 'US', 'Messages', 72, 2083.24, 149921.43, 'Active'),
+  c('De Quran', 'UK', 'Leads', 69, 2278.54, 157219.03),
+  c('Tajweed ul Quran', 'USCA', 'Messages', 68, 1613.2, 109697.74),
+  c('Al Huda Online', 'UK', 'Leads', 66, 2477.81, 163535.33),
+  c('TIAOB', 'US', 'Messages', 65, 1636.79, 106391.33),
+  c('Al Burhan', 'UK', 'Leads', 60, 2542.26, 152535.63),
+  c('eQuran', 'UK', 'Leads', 56, 2258.88, 126497.07),
+  c('Quran School', 'US', 'Messages', 49, 1415.94, 69381.14),
+  c('Al Ziker', 'UK', 'Leads', 45, 2363.13, 106340.66),
+  c('Online Quran', 'AUSNZ', 'Leads', 38, 2858.38, 108618.44, 'Active'),
+]
+
+export const adAccountSpend = [
+  { label: 'Ad Account 01', amount: 15298380.65 },
+  { label: 'Ad Account 02', amount: 9264762.48 },
+  { label: 'Ad Account 03', amount: 4548341.63 },
+  { label: 'Ad Account 04', amount: 2197854.25 },
+  { label: 'Ad Account 05', amount: 1006706.7 },
+]
+
+export type Review = {
+  author: string
+  org?: string
+  date: string
+  quote: string
+  dir?: 'rtl'
+}
+
+export const reviews: Review[] = [
+  {
+    author: 'Abdul Basit Saleem',
+    date: '17 Oct 2025',
+    quote:
+      "I personally know Noman Bhai. I've worked with him several times to run business ads for my different friends, and the results were always excellent. He is truly an expert in Meta Ads — whatever target you give him, he achieves it efficiently.",
+  },
+  {
+    author: 'Muhammad Kashif Noman',
+    date: '28 Oct 2025',
+    quote:
+      'Very good experience with brother Noman. Alhamdulillah my Quran Academy got real students and a lot of reach. He works with honesty and good niyyah. May Allah give him more success in halal rizq.',
+  },
+  {
+    author: 'The Islamic Academy of Britain',
+    org: 'Online Quran Academy · UK',
+    date: '17 Jun 2024',
+    quote:
+      "I'm very satisfied with Noman Gulistan Digital Marketing. His expertise boosted my Online Quran Academy. Highly recommended.",
+  },
+  {
+    author: 'Quran Success Academy',
+    org: 'Online Quran Academy',
+    date: '29 Nov 2025',
+    quote:
+      "Alhamdulillah, I'm satisfied with the marketing service provided by Noman Gulistan for my Quran Academy. Highly recommended.",
+  },
+  {
+    author: 'Tajweed Ul Quran',
+    org: 'Online Quran Academy',
+    date: '28 Oct 2025',
+    quote: 'I worked with Noman Gulistan for my Quran Academy ads and Alhamdulillah got amazing response.',
+  },
+  {
+    author: 'Aamir Mehmood',
+    date: '29 Oct 2025',
+    quote: 'Good & trusted team. Highly recommended.',
+  },
+]
+
+export const formatPKR = (n: number) => `PKR ${n.toLocaleString('en-US', { maximumFractionDigits: 2 })}`
+
+export const formatCompactPKR = (n: number) => {
+  if (n >= 10_000_000) return `${(n / 10_000_000).toFixed(1)} Crore`
+  if (n >= 100_000) return `${(n / 100_000).toFixed(1)} Lakh`
+  return formatPKR(n)
+}
+
+export const campaignStats = {
+  totalResults: campaigns.reduce((s, x) => s + x.results, 0),
+  totalLeads: campaigns.filter((x) => x.objective === 'Leads').reduce((s, x) => s + x.results, 0),
+  totalMessages: campaigns.filter((x) => x.objective === 'Messages').reduce((s, x) => s + x.results, 0),
+  academies: new Set(campaigns.map((x) => x.name.toLowerCase())).size,
+  fourMonthSpend: adAccountSpend.reduce((s, x) => s + x.amount, 0),
+  bestCostPerLead: campaigns.filter((x) => x.objective === 'Leads').reduce((a, b) => (b.costPerResult < a.costPerResult ? b : a)),
+  bestCostPerMessage: campaigns
+    .filter((x) => x.objective === 'Messages')
+    .reduce((a, b) => (b.costPerResult < a.costPerResult ? b : a)),
+  mostResults: campaigns.reduce((a, b) => (b.results > a.results ? b : a)),
+}
