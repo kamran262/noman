@@ -1,6 +1,6 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
-@import 'shadcn/tailwind.css';
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -76,14 +76,24 @@
 }
 
 @utility text-gold-gradient {
-  background-image: linear-gradient(135deg, #ffe55c 0%, #ffd700 40%, #f59e0b 100%);
+  background-image: linear-gradient(
+    135deg,
+    #ffe55c 0%,
+    #ffd700 40%,
+    #f59e0b 100%
+  );
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
 @utility bg-gold-gradient {
-  background-image: linear-gradient(135deg, #ffe55c 0%, #ffd700 45%, #f59e0b 100%);
+  background-image: linear-gradient(
+    135deg,
+    #ffe55c 0%,
+    #ffd700 45%,
+    #f59e0b 100%
+  );
 }
 
 @utility bg-grid {
@@ -91,4 +101,22 @@
     linear-gradient(rgba(255, 215, 0, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 215, 0, 0.05) 1px, transparent 1px);
   background-size: 56px 56px;
+}
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-academy-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+}
+
+.group\/marquee:hover .animate-academy-marquee {
+  animation-play-state: paused;
 }
