@@ -75,18 +75,17 @@ export function HomeHero() {
           {/* HEADLINE */}
 
           <h1 className="max-w-[650px] text-balance text-[40px] font-extrabold leading-[1.08] tracking-[-0.045em] text-white sm:text-5xl md:text-6xl xl:text-[68px]">
-            Growing Quran Academies to{" "}
+            Let's Take Your{" "}
             <span className="bg-gradient-to-r from-[#FFF0A6] via-[#FACC15] to-[#E99A08] bg-clip-text text-transparent">
-              Unlock Their Full Potential.
+              Quran Academy to the Next Level.{" "}
             </span>
           </h1>
 
           {/* DESCRIPTION */}
 
           <p className="mt-7 max-w-[560px] text-sm leading-7 text-zinc-300 sm:text-base sm:leading-8">
-            Helping Quran academies attract more international students through
-            strategic Meta Ads, data-driven marketing, and proven growth
-            strategies.
+            With 9+ years of experience, we help Quran academies grow through
+            professional digital marketing.
           </p>
 
           {/* SPECIALTIES */}
@@ -132,7 +131,7 @@ export function HomeHero() {
 
           <div className="absolute inset-0 z-10">
             <Image
-              src="/images/noman-gulistan.png"
+              src="/images/nom.PNG"
               alt="Noman Gulistan - Quran Academy Growth Specialist"
               fill
               priority
@@ -161,10 +160,8 @@ export function HomeHero() {
             </span>
 
             <div>
-              <p className="text-xs font-extrabold text-white">
-                Growth Focused
-              </p>
-              <p className="text-[10px] text-zinc-400">Data-driven Meta Ads</p>
+              <p className="text-xs font-extrabold text-white">9+ Years</p>
+              <p className="text-[10px] text-zinc-400">Experience</p>
             </div>
           </motion.div>
 
@@ -184,10 +181,8 @@ export function HomeHero() {
             </span>
 
             <div>
-              <p className="text-xs font-extrabold text-white">
-                Global Student Leads
-              </p>
-              <p className="text-[10px] text-zinc-400">International Markets</p>
+              <p className="text-xs font-extrabold text-white">Work With</p>
+              <p className="text-[10px] text-zinc-400">1500+ Academies</p>
             </div>
           </motion.div>
 

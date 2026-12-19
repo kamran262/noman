@@ -123,7 +123,7 @@ export function Logo() {
           Noman Gulistan
         </span>
         <span className="text-xs font-medium tracking-wide text-amber-400">
-          Quran Academy Growth Specialist
+          Quran Academies Marketing Specialist
         </span>
       </span>
     </Link>

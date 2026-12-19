@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | Noman Gulistan",
   },
   description:
-    "Meta Ads, WhatsApp lead routing and landing pages built exclusively for Quran academies. 8+ years, 1,000+ academies, 15 Crore+ PKR ad spend managed.",
+    "Meta Ads, WhatsApp lead routing and landing pages built exclusively for Quran academies. 9+ years, 1500+ academies, 50 Crore+ PKR ad spend managed.",
   generator: "v0.app",
   icons: {
     icon: [
