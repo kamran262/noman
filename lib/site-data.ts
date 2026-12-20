@@ -168,6 +168,72 @@ export const reviews: Review[] = [
     date: "29 Oct 2025",
     quote: "Good & trusted team. Highly recommended.",
   },
+
+  // NEW REVIEWS
+
+  {
+    author: "Al Saif Quran For Everyone",
+    org: "Online Quran Academy",
+    date: "Facebook Recommendation",
+    quote:
+      "Highly recommend Noman Gulistan! Excellent Quran Academy marketing services with great support and results. Truly one of the best!",
+  },
+  {
+    author: "Hidaya Online Quran Tutoring",
+    org: "Online Quran Academy",
+    date: "5 Mar",
+    quote:
+      "Noman Gulistan helped grow my Quran Academy and Alhamdulillah we saw real improvement. I am satisfied and pray Allah bless his work.",
+  },
+  {
+    author: "Daydreamer Visa Consultant",
+    org: "Consultancy",
+    date: "5 Mar",
+    quote: "Satisfied with services and highly recommended!",
+  },
+  {
+    author: "Fahm-ul-Quran",
+    org: "Online Quran Academy",
+    date: "5 Mar",
+    quote:
+      "I worked with Noman Gulistan for my Quran Academy marketing and Alhamdulillah the results were good. We started receiving genuine student inquiries and our online presence improved. He guided us properly and stayed supportive throughout. I am satisfied and I recommend him to other Quran Academy owners. May Allah put barakah in his efforts.",
+  },
+
+  {
+    author: "Nation Online Center",
+    org: "Online Quran Academy",
+    date: "2 Mar",
+    quote:
+      "Alhamdulillah, satisfied with Noman Gulistan's marketing services for my Quran Academy.",
+  },
+  {
+    author: "Learn Quran With Us",
+    org: "Online Quran Academy",
+    date: "29 Oct 2025",
+    quote:
+      "Alhamdulillah we had a wonderful experience with brother Noman. He promoted our Quran Academy with honesty and professionalism. May Allah reward him for helping spread the message of the Qur’an.",
+  },
+  {
+    author: "Anwaar-Ul-Quran",
+    org: "Online Quran Academy",
+    date: "29 Oct 2025",
+    quote:
+      "I truly appreciate the effort of brother Noman. He helped my Quran Academy reach more students online.",
+  },
+  {
+    author: "Quranwise313",
+    org: "Online Quran Academy",
+    date: "29 Oct 2025",
+    quote:
+      "Very good experience with Noman bhai. He promoted my Quran Academy and Alhamdulillah I started getting regular students. Honest person and always available for support.",
+  },
+  {
+    author: "EQuran Studies",
+    org: "Online Quran Academy",
+    date: "29 Oct 2025",
+    quote:
+      "I took marketing services from Noman bhai for my Quran Academy. Alhamdulillah the response was excellent. He’s an honest person who really wants his clients to grow. May Allah reward him.",
+  },
 ];
 
 export const formatPKR = (n: number) =>

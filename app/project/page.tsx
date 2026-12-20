@@ -11,6 +11,7 @@ import { SpendBreakdown } from "@/components/proof/spend-breakdown";
 import { RecordHighlights } from "@/components/proof/record-highlights";
 import { ReviewWall } from "@/components/proof/review-wall";
 import { CtaBanner } from "@/components/cta-banner";
+import { ArrowRight, EyeIcon } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Portfolio & Proof",
@@ -20,15 +21,21 @@ export const metadata: Metadata = {
 
 const heroStats = [
   {
-    label: "Leads & WhatsApp chats",
-    value: `${campaignStats.totalResults.toLocaleString()}+`,
+    label: "Years of Experience",
+    value: "9+",
   },
   {
-    label: "Spent in last 4 months",
-    value: `${formatCompactPKR(campaignStats.fourMonthSpend)}+`,
+    label: "Academies Worked With",
+    value: "1,500+",
   },
-  { label: "Verified campaigns", value: campaigns.length.toString() },
-  { label: "Client recommendations", value: reviews.length.toString() },
+  {
+    label: "PKR Ad Spend Managed",
+    value: "50 Crore+",
+  },
+  {
+    label: "Client Satisfaction",
+    value: "100%",
+  },
 ];
 
 export default function ProjectPage() {
@@ -45,7 +52,7 @@ export default function ProjectPage() {
         description="Real clients. Real spend. Real growth. Every number below is taken from Meta Ads Manager for academies we've run campaigns for."
         bgImageUrl="/images/portfolio-bg-image.png"
       >
-        <dl className="mt-4 grid w-full max-w-4xl grid-cols-2 gap-3 md:grid-cols-4">
+        <dl className="mt-4 justify-center grid w-full max-w-4xl grid-cols-2 gap-3 md:grid-cols-4">
           {heroStats.map((s) => (
             <div
               key={s.label}
@@ -110,6 +117,18 @@ export default function ProjectPage() {
         />
         <div className="mt-12">
           <ReviewWall />
+        </div>
+        <div className="mt-8 flex justify-center">
+          <a
+            href="https://www.facebook.com/nomangulistan0/reviews/?id=100064771309518&sk=reviews"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-primary/30 px-6 py-3 text-sm font-semibold text-heading transition-all duration-300 hover:border-primary hover:bg-primary hover:text-white"
+          >
+            <EyeIcon className="size-4" aria-hidden="true" />
+            See All Reviews on Facebook
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </a>
         </div>
       </Section>
 
