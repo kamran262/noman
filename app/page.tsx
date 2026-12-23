@@ -15,10 +15,9 @@ export default function HomePage() {
     <>
       <HomeHero />
       <AcademiesMarquee />
-      <ProofComparisonView />
       <PainPoints />
       <ServicesOverview />
-
+      <ScreenshotProofGallery />
       <Proof />
       <Process />
       <Testimonials />
