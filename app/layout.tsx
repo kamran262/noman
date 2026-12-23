@@ -18,16 +18,7 @@ export const metadata: Metadata = {
     template: "%s | Noman Gulistan",
   },
   description:
-    "Meta Ads, WhatsApp lead routing and landing pages built exclusively for Quran academies. 9+ years, 1500+ academies, 50 Crore+ PKR ad spend managed.",
-  generator: "v0.app",
-  icons: {
-    icon: [
-      { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-      { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-      { url: "/icon.svg", type: "image/svg+xml" },
-    ],
-    apple: "/apple-icon.png",
-  },
+    "Meta Ads, WhatsApp lead routing and landing pages built exclusively for Quran academies. 9+ years, 1500+ academies, 30 Crore+ PKR ad spend managed.",
 };
 
 export const viewport: Viewport = {

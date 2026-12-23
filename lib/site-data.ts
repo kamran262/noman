@@ -3,7 +3,7 @@ export const contact = {
   phoneLocal: "0340 0513529",
   whatsappUrl: "https://wa.me/923400513529",
   address: "Road 4B, Rawalpindi, Pakistan",
-  hours: "Monday – Saturday (09:00 – 17:00 PKT)",
+  hours: "Open 24 Hours · 7 Days a Week",
 };
 
 export const navLinks = [
@@ -17,7 +17,7 @@ export const navLinks = [
 export const heroMetrics = [
   { value: "9+", label: "Years Experience" },
   { value: "1500+", label: "Academies Worked With" },
-  { value: "50 Crore+", label: "PKR Ad Spend Managed" },
+  { value: "30 Crore+", label: "PKR Ad Spend Managed" },
 ];
 
 export type Region = "UK" | "US" | "USCA" | "AUSNZ" | "EU";
@@ -263,3 +263,145 @@ export const campaignStats = {
     .reduce((a, b) => (b.costPerResult < a.costPerResult ? b : a)),
   mostResults: campaigns.reduce((a, b) => (b.results > a.results ? b : a)),
 };
+
+// ----------------------
+export type EvidenceCategory = "all" | "leads" | "whatsapp";
+export type ProofCategory = Exclude<EvidenceCategory, "all">;
+export type CampaignStatus = "Active" | "Paused";
+export type MessageSender = "inbound" | "outbound";
+
+export interface WhatsAppMessage {
+  readonly id: string;
+  readonly sender: MessageSender;
+  readonly text: string;
+  readonly time: string;
+  readonly readReceipt?: boolean;
+}
+
+export interface AdsMetricRow {
+  readonly campaign: string;
+  readonly status: CampaignStatus;
+  readonly resultsLabel: string;
+  readonly resultsValue: string;
+  readonly costPerResult: string;
+  readonly amountSpent: string;
+}
+
+export interface WhatsAppProof {
+  readonly contactName: string;
+  readonly subtitle: string;
+  readonly responseStat: string;
+  readonly messages: readonly WhatsAppMessage[];
+  readonly screenshotSrc?: string;
+}
+
+export interface AdsDashboardProof {
+  readonly title: string;
+  readonly dateRange: string;
+  readonly headlineStat: string;
+  readonly headlineLabel: string;
+  readonly rows: readonly AdsMetricRow[];
+  readonly screenshotSrc?: string;
+}
+
+export interface EvidenceSlide {
+  readonly id: string;
+  readonly category: ProofCategory;
+  readonly badge: string;
+  readonly academy: string;
+  readonly region: string;
+  readonly summary: string;
+  readonly whatsapp: WhatsAppProof;
+  readonly ads: AdsDashboardProof;
+}
+
+export const EVIDENCE_SLIDES: readonly EvidenceSlide[] = [
+  {
+    id: "al-mustafa-uk",
+    category: "leads",
+    badge: "Most Leads",
+    academy: "Al Mustafa Academy",
+    region: "United Kingdom",
+    summary: "787 form leads & instant WhatsApp trial routing",
+    whatsapp: {
+      contactName: "WhatsApp Business • UK Leads",
+      subtitle: "Verified Academy Inbox",
+      responseStat: "98% Response Rate • 1,200+ Chats",
+      messages: [
+        {
+          id: "m1",
+          sender: "inbound",
+          text: "Assalamu Alaikum, I saw your ad and want to enroll my 2 kids in online Quran classes.",
+          time: "7:35 PM",
+        },
+        {
+          id: "m2",
+          sender: "outbound",
+          text: "Wa Alaikum Assalam! Yes, 6:30 PM & 8:00 PM UK trial slots are open.",
+          time: "7:38 PM",
+          readReceipt: true,
+        },
+      ],
+    },
+    ads: {
+      title: "Meta Ads Manager — Growth Campaign",
+      dateRange: "Last 90 Days (Dummy Data)",
+      headlineStat: "PKR 932.14",
+      headlineLabel: "Avg. Cost / Lead",
+      rows: [
+        {
+          campaign: "UK_Parents_LeadForm_V3",
+          status: "Active",
+          resultsLabel: "Leads",
+          resultsValue: "787",
+          costPerResult: "PKR 932.14",
+          amountSpent: "PKR 733,597.16",
+        },
+      ],
+    },
+  },
+  {
+    id: "al-burhan-na",
+    category: "whatsapp",
+    badge: "Lowest Chat Cost",
+    academy: "Al Burhan Institute",
+    region: "US & Canada",
+    summary: "546 WhatsApp conversations started",
+    whatsapp: {
+      contactName: "WhatsApp Business • US/CA",
+      subtitle: "Click-to-WhatsApp Funnel",
+      responseStat: "96% Reply < 3m • 546 Starts",
+      messages: [
+        {
+          id: "m1",
+          sender: "inbound",
+          text: "Looking for a female Tajweed teacher for my daughter in Toronto.",
+          time: "2:14 PM",
+        },
+        {
+          id: "m2",
+          sender: "outbound",
+          text: "Matched with a certified tutor. Sending the trial booking link now.",
+          time: "2:15 PM",
+          readReceipt: true,
+        },
+      ],
+    },
+    ads: {
+      title: "Meta Ads Manager — Messaging Objective",
+      dateRange: "Last 60 Days (Dummy Data)",
+      headlineStat: "PKR 1,162.77",
+      headlineLabel: "Cost / Message",
+      rows: [
+        {
+          campaign: "US_CA_CTWA_Hifz_Broad",
+          status: "Active",
+          resultsLabel: "Chats",
+          resultsValue: "546",
+          costPerResult: "PKR 1,162.77",
+          amountSpent: "PKR 634,871.27",
+        },
+      ],
+    },
+  },
+] as const;

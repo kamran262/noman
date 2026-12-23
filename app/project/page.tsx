@@ -12,6 +12,7 @@ import { RecordHighlights } from "@/components/proof/record-highlights";
 import { ReviewWall } from "@/components/proof/review-wall";
 import { CtaBanner } from "@/components/cta-banner";
 import { ArrowRight, EyeIcon } from "lucide-react";
+import { ProofComparisonView } from "@/components/ProofComparisonView";
 
 export const metadata: Metadata = {
   title: "Portfolio & Proof",
@@ -30,7 +31,7 @@ const heroStats = [
   },
   {
     label: "PKR Ad Spend Managed",
-    value: "50 Crore+",
+    value: "30 Crore+",
   },
   {
     label: "Client Satisfaction",
@@ -68,7 +69,7 @@ export default function ProjectPage() {
           ))}
         </dl>
       </PageHero>
-
+      <ProofComparisonView />
       <Section className="bg-surface">
         <SpendBreakdown />
       </Section>
