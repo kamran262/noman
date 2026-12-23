@@ -5,10 +5,10 @@ import { Proof } from "@/components/home/proof";
 import { Process } from "@/components/home/process";
 import { Testimonials } from "@/components/home/testimonials";
 import { CtaBanner } from "@/components/cta-banner";
-import { ScreenshotProofGallery } from "@/components/screenshot-proof-gallery";
 import { AcademiesMarquee } from "@/components/academies-marquee";
 import { EvidenceCarouselSection } from "@/components/evidence-carousel-section";
 import { ProofComparisonView } from "@/components/ProofComparisonView";
+import { ScreenshotProofGallery } from "@/components/ScreenshotProofGallery";
 
 export default function HomePage() {
   return (
