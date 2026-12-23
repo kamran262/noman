@@ -103,8 +103,11 @@ const jsonLd = {
   ],
   sameAs: [
     // Add real social links here (e.g. LinkedIn, Instagram, Facebook)
-    // "https://www.linkedin.com/in/your-handle",
-    // "https://www.instagram.com/your-handle",
+    "https://www.facebook.com/nomangulistan0",
+    "https://www.instagram.com/noman.gulistan",
+    "https://www.instagram.com/noman._.gulistan",
+    "https://www.linkedin.com/in/noman-gul-marketer",
+    // add the exact LinkedIn URL here
   ],
 };
 
